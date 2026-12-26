@@ -53,8 +53,8 @@ ACCENT = "#a78bfa"             # ASCII art color (light blue dots)
 HEADER_COLOR = "#ff6b9d"       # bold red "login@login" header + prompt user/path
 LABEL_COLOR = "#ffffff"        # bold field labels
 VALUE_COLOR = "#ffaacc"        # field values (cyan/blue)
-PALETTE = ["#0b1120", "#e8384f", "#3ddc84", "#ffd166", "#4d8cff",
-           "#b16cff", "#39e0d0", "#e8e8e8"]
+PALETTE = ["#120a1f", "#1e0a3c", "#4a0e2e", "#ff6b9d", "#ffaacc",
+           "#a78bfa", "#c4b5fd", "#9a86b8"]
 
 PROMPT_COMMANDS = [
     "fullstack developer",
@@ -424,7 +424,7 @@ def build_svg(art_rows, fields):
         delay = 0.5 + len(fields) * 0.06 + i * 0.05
         swatch_lines.append(
             f'\n      <rect x="{x:.1f}" y="{swatch_y:.1f}" width="{SWATCH}" height="{SWATCH}" rx="3" '
-            f'fill="{color}" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:{delay:.2f}s" />'
+            f'fill="{color}" stroke="#3a2a5a" stroke-width="1" class="swatch" style="animation-delay:{delay:.2f}s" />'
         )
     swatch_svg = "".join(swatch_lines)
 
@@ -505,7 +505,6 @@ def main():
     fields = list(PROFILE_FIELDS)
     fields.extend([
         ("GitHub.Repos", stats["repos"]),
-        ("GitHub.Stars", stats["stars"]),
         ("GitHub.Followers", stats["followers"]),
         ("GitHub.Languages", stats["top_languages"]),
         ('GitHub.Contributions', stats["contributions"])
