@@ -1,14 +1,6 @@
 <div align="center">
 
-<!-- Header Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0000,50:4a0e2e,100:1e0a3c&height=200&section=header&text=Hi%2C%20I'm%20Alvin%20&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=%20Developer%20%7C%20Designer&descAlignY=60&descColor=ffaacc" width="100%"/>
-
-<!-- Typing SVG -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Frontend+%26+Backend+Developer;UI%2FUX+Enthusiast;Community+Researcher;Always+learning+new+things+%F0%9F%9A%80" alt="Typing SVG" />
-</a>
-
-<br/>
+<img src="https://raw.githubusercontent.com/alvinkur/alvinkur/refs/heads/main/assets/profile.svg" alt="animated ascii profile card" width="100%" />
 
 </div>
 
